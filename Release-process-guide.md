@@ -1,4 +1,6 @@
-## Conventions
+## ✅  Conventions
+Conventions are needed in order to ensure consistency not only within the a single project but also when having multiple libraries/applications. As the organization grows the needs for a more-standard way to work grows as well.
+
 ### 🔤  Version naming 
 [SemVer](https://semver.org/) is one of the most common and accepted versioning systems out there. It's very clear and easy to read.
 
@@ -86,3 +88,10 @@ Once the release process is completed, the lib/app version in the `develop` bran
 To do this, create a new pull request from branch called `version-bump` which includes 2 changes, the `CHANGELOG.MD` change and the `Versions.kt` change as follows and merge it into `develop`
 
 ![image](https://user-images.githubusercontent.com/4492972/105041106-5af03d80-5a41-11eb-8c92-7213cea3287a.png)
+
+### 🔥 Hot-fixes
+If a production critical issue is found, a branch called `rc-x.y.z+1` should be cut out right from `rc-x.y.z` in order to fix the issue based on the release codebase without any non-tested feature.
+
+A pull request from `rc-x.y.z+1` to `master` should be created in order to keep `master` up-to-date with the latest production code.
+
+Once merged, a new pull request should be created from `master` to `develop` to keep the development environment consistent and with the latest fixes.
