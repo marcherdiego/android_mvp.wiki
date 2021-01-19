@@ -66,6 +66,8 @@ If you are not using Kotlin DSL in your project (standard groovy files), then in
 **This way there is an automatic way to fetch/bump the library version.**
 
 ## 📦  Release process steps 
+The release process consists in three major stages: Development, branch-out and version bump.
+
 ### 💻  Development stage 
 Every new feature/bug-fix should be done from a branch taken from the latest develop commit. This ensures that every other feature/bug-fix is present in the current working environment.
 
