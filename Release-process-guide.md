@@ -90,7 +90,7 @@ To do this, create a new pull request from branch called `version-bump` which in
 ![image](https://user-images.githubusercontent.com/4492972/105041106-5af03d80-5a41-11eb-8c92-7213cea3287a.png)
 
 ### 🔥 Hot-fixes
-If a production critical issue is found, a branch called `rc-x.y.z+1` should be cut out right from `rc-x.y.z` in order to fix the issue based on the release codebase without any non-tested feature.
+If a production critical issue is found, a branch called `rc-x.y.z+1` should be cut-out right from `rc-x.y.z` in order to fix the issue based on the release codebase without any non-tested feature.
 
 A pull request from `rc-x.y.z+1` to `master` should be created in order to keep `master` up-to-date with the latest production code.
 
