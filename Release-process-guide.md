@@ -1,6 +1,6 @@
 ## Conventions
 ### Version naming
-[SemVer](https://semver.org/) is one of the most common and accepter versioning systems out there. It's very clear and easy to read.
+[SemVer](https://semver.org/) is one of the most common and accepted versioning systems out there. It's very clear and easy to read.
 
 ### Branching model
 Using [this branching model](https://nvie.com/posts/a-successful-git-branching-model/) model ensures you that your projects are fully traceable and well organized.
