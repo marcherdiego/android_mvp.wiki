@@ -1,10 +1,18 @@
-# Release process guide
+## Version naming conventions
+[SemVer](https://semver.org/) is one of the most common and accepter versioning systems out there. It's very clear and easy to read.
 
 ## Branching model
-https://nvie.com/posts/a-successful-git-branching-model/
+Using [this branching model](https://nvie.com/posts/a-successful-git-branching-model/) model ensures you that your projects are fully traceable and well organized.
 
-## Version naming conventions
-https://semver.org/
+The naming conventions we are going to use are:
+
+`master` - Production code
+
+`develop` - Development code, Alpha releases, QA-ready code
+
+`rc-x.y.z` - Release candidate for version x.y.z
+
+`hotfix-*` - Hotfix code, branched-out from `rc-*` and merged to both `develop` and `master` after testing
 
 ## Changelog file
 Changelog should be added in order to keep track of which features or fixes are present on each release.
