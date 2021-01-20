@@ -4,7 +4,7 @@ Conventions are needed in order to ensure consistency not only within the a sing
 ### 🔤  Version naming 
 [SemVer](https://semver.org/) is one of the most common and accepted versioning systems out there. It's very clear and easy to read.
 
-The schema follows this form: `<major>.<minor>.<path>` eg. `1.0.0` or `2.13.1`
+The schema follows this form: `<major>.<minor>.<patch>` eg. `1.0.0` or `2.13.1`
 
 #### Major changes 
 
